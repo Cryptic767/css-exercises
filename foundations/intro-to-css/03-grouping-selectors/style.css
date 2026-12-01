@@ -1,1 +1,16 @@
 /* Add CSS Styling */
+.one {
+color: rgb(255, 255, 255);
+background-color: #000;
+}
+
+.two {
+background-color: hsl(60, 100%, 50%);
+}
+
+.one, .two {
+font-size: 28px;
+font-family: Helvetica, "Times New Roman" sans-serif;
+}
+
+
